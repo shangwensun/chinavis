@@ -1,0 +1,188 @@
+[
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "role": "诸葛亮",
+    "role_type": "老生"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "role": "司马懿",
+    "role_type": "净"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "role": "司马师",
+    "role_type": "净"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "role": "司马昭",
+    "role_type": "小生"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "role": "赵云",
+    "role_type": "老生"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "role": "老军甲",
+    "role_type": "丑"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "role": "老军乙",
+    "role_type": "丑"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "杨延昭",
+    "role_type": "老生"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "孟良",
+    "role_type": "净"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "焦赞",
+    "role_type": "净"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "程宣",
+    "role_type": "丑"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "赵德芳",
+    "role_type": "老生"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "杨继业",
+    "role_type": "外"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "杨宗保",
+    "role_type": "小生"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "佘太君",
+    "role_type": "老旦"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "role": "柴夫人",
+    "role_type": "正旦"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "role": "王春娥",
+    "role_type": "旦"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "role": "薛保",
+    "role_type": "外"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "role": "薛倚哥",
+    "role_type": "小生"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "role": "刘世昌",
+    "role_type": "老生"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "role": "张别古",
+    "role_type": "丑"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "role": "赵大",
+    "role_type": "丑"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "role": "包拯",
+    "role_type": "净"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "role": "祢衡",
+    "role_type": "老生"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "role": "曹操",
+    "role_type": "净"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "role": "陈宫",
+    "role_type": "老生"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "role": "曹操",
+    "role_type": "净"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "role": "吕伯奢",
+    "role_type": "末"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "role": "班头甲",
+    "role_type": "丑"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "role": "班头乙",
+    "role_type": "丑"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "role": "店家",
+    "role_type": "丑"
+  }
+]

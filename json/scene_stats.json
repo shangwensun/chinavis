@@ -1,0 +1,272 @@
+[
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "scene": "【第一场】",
+    "line_rows": "68",
+    "speech_rows": "52",
+    "stage_rows": "15",
+    "char_count": "788",
+    "role_count": "7"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "scene": "【第三场】",
+    "line_rows": "2",
+    "speech_rows": "0",
+    "stage_rows": "1",
+    "char_count": "22",
+    "role_count": "0"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "scene": "【第二场】",
+    "line_rows": "2",
+    "speech_rows": "0",
+    "stage_rows": "1",
+    "char_count": "37",
+    "role_count": "0"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "scene": "【第五场】",
+    "line_rows": "12",
+    "speech_rows": "7",
+    "stage_rows": "4",
+    "char_count": "127",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "scene": "【第六场】",
+    "line_rows": "7",
+    "speech_rows": "3",
+    "stage_rows": "3",
+    "char_count": "119",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "scene": "【第四场】",
+    "line_rows": "67",
+    "speech_rows": "52",
+    "stage_rows": "14",
+    "char_count": "1332",
+    "role_count": "8"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第一场】",
+    "line_rows": "8",
+    "speech_rows": "4",
+    "stage_rows": "3",
+    "char_count": "183",
+    "role_count": "1"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第七场】",
+    "line_rows": "37",
+    "speech_rows": "27",
+    "stage_rows": "9",
+    "char_count": "634",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第三场】",
+    "line_rows": "16",
+    "speech_rows": "11",
+    "stage_rows": "4",
+    "char_count": "236",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第九场】",
+    "line_rows": "14",
+    "speech_rows": "8",
+    "stage_rows": "5",
+    "char_count": "245",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第二场】",
+    "line_rows": "34",
+    "speech_rows": "26",
+    "stage_rows": "7",
+    "char_count": "594",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第五场】",
+    "line_rows": "4",
+    "speech_rows": "1",
+    "stage_rows": "2",
+    "char_count": "84",
+    "role_count": "1"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第八场】",
+    "line_rows": "51",
+    "speech_rows": "43",
+    "stage_rows": "7",
+    "char_count": "520",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第六场】",
+    "line_rows": "25",
+    "speech_rows": "19",
+    "stage_rows": "5",
+    "char_count": "335",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第十场】",
+    "line_rows": "60",
+    "speech_rows": "48",
+    "stage_rows": "11",
+    "char_count": "1052",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "scene": "【第四场】",
+    "line_rows": "4",
+    "speech_rows": "1",
+    "stage_rows": "2",
+    "char_count": "88",
+    "role_count": "1"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "scene": "正文",
+    "line_rows": "159",
+    "speech_rows": "149",
+    "stage_rows": "9",
+    "char_count": "2626",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "scene": "【第一场】",
+    "line_rows": "158",
+    "speech_rows": "146",
+    "stage_rows": "11",
+    "char_count": "2777",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "scene": "【第二场】",
+    "line_rows": "124",
+    "speech_rows": "106",
+    "stage_rows": "17",
+    "char_count": "1416",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "scene": "【第一场】",
+    "line_rows": "9",
+    "speech_rows": "6",
+    "stage_rows": "2",
+    "char_count": "264",
+    "role_count": "1"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "scene": "【第三场】",
+    "line_rows": "10",
+    "speech_rows": "7",
+    "stage_rows": "2",
+    "char_count": "234",
+    "role_count": "1"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "scene": "【第二场】",
+    "line_rows": "65",
+    "speech_rows": "56",
+    "stage_rows": "8",
+    "char_count": "1254",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "scene": "【第四场】",
+    "line_rows": "146",
+    "speech_rows": "126",
+    "stage_rows": "19",
+    "char_count": "2299",
+    "role_count": "10"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "scene": "【第一场】",
+    "line_rows": "70",
+    "speech_rows": "61",
+    "stage_rows": "8",
+    "char_count": "1507",
+    "role_count": "6"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "scene": "【第三场】",
+    "line_rows": "31",
+    "speech_rows": "26",
+    "stage_rows": "4",
+    "char_count": "416",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "scene": "【第二场】",
+    "line_rows": "102",
+    "speech_rows": "92",
+    "stage_rows": "9",
+    "char_count": "1576",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "scene": "【第四场】",
+    "line_rows": "115",
+    "speech_rows": "93",
+    "stage_rows": "21",
+    "char_count": "2058",
+    "role_count": "4"
+  }
+]

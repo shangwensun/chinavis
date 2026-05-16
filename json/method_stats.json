@@ -1,0 +1,470 @@
+[
+  {
+    "method": "二黄原板",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "14"
+  },
+  {
+    "method": "二黄原板",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "7"
+  },
+  {
+    "method": "二黄原板",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "5"
+  },
+  {
+    "method": "二黄原板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "2"
+  },
+  {
+    "method": "二黄导板",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "2"
+  },
+  {
+    "method": "二黄导板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "二黄快三眼",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "2"
+  },
+  {
+    "method": "二黄慢板",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "2"
+  },
+  {
+    "method": "二黄慢板",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "2"
+  },
+  {
+    "method": "二黄慢板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "二黄摇板",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "33"
+  },
+  {
+    "method": "二黄摇板",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "20"
+  },
+  {
+    "method": "二黄摇板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "5"
+  },
+  {
+    "method": "二黄摇板",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "2"
+  },
+  {
+    "method": "内白",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "4"
+  },
+  {
+    "method": "内白",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "3"
+  },
+  {
+    "method": "内白",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "1"
+  },
+  {
+    "method": "内白",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "1"
+  },
+  {
+    "method": "内西皮导板",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "1"
+  },
+  {
+    "method": "内西皮导板",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "1"
+  },
+  {
+    "method": "内西皮导板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "反二黄原板",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "2"
+  },
+  {
+    "method": "反二黄慢板",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "5"
+  },
+  {
+    "method": "叫头",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "1"
+  },
+  {
+    "method": "叫头",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "1"
+  },
+  {
+    "method": "同念",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "同白",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "34"
+  },
+  {
+    "method": "同白",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "12"
+  },
+  {
+    "method": "同白",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "11"
+  },
+  {
+    "method": "同白",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "4"
+  },
+  {
+    "method": "同西皮摇板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "3"
+  },
+  {
+    "method": "哭",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "4"
+  },
+  {
+    "method": "哭",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "3"
+  },
+  {
+    "method": "哭",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "引子",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "1"
+  },
+  {
+    "method": "引子",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "1"
+  },
+  {
+    "method": "引子",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "1"
+  },
+  {
+    "method": "引子",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "引子",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "念",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "10"
+  },
+  {
+    "method": "念",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "9"
+  },
+  {
+    "method": "念",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "8"
+  },
+  {
+    "method": "念",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "7"
+  },
+  {
+    "method": "念",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "4"
+  },
+  {
+    "method": "念",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "2"
+  },
+  {
+    "method": "数板",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "4"
+  },
+  {
+    "method": "白",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "215"
+  },
+  {
+    "method": "白",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "177"
+  },
+  {
+    "method": "白",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "118"
+  },
+  {
+    "method": "白",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "103"
+  },
+  {
+    "method": "白",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "92"
+  },
+  {
+    "method": "白",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "74"
+  },
+  {
+    "method": "笑",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "3"
+  },
+  {
+    "method": "笑",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "3"
+  },
+  {
+    "method": "笑",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "3"
+  },
+  {
+    "method": "笑",
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "speech_rows": "1"
+  },
+  {
+    "method": "笑",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "1"
+  },
+  {
+    "method": "西皮二六板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "7"
+  },
+  {
+    "method": "西皮二六板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "2"
+  },
+  {
+    "method": "西皮二六板",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "1"
+  },
+  {
+    "method": "西皮原板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "2"
+  },
+  {
+    "method": "西皮原板",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "1"
+  },
+  {
+    "method": "西皮原板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "西皮导板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "西皮导板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "1"
+  },
+  {
+    "method": "西皮快板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "22"
+  },
+  {
+    "method": "西皮快板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "10"
+  },
+  {
+    "method": "西皮快板",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "3"
+  },
+  {
+    "method": "西皮快板",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "1"
+  },
+  {
+    "method": "西皮慢板",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "2"
+  },
+  {
+    "method": "西皮慢板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "2"
+  },
+  {
+    "method": "西皮慢板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "2"
+  },
+  {
+    "method": "西皮摇板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "44"
+  },
+  {
+    "method": "西皮摇板",
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "speech_rows": "16"
+  },
+  {
+    "method": "西皮摇板",
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "speech_rows": "12"
+  },
+  {
+    "method": "西皮摇板",
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "speech_rows": "5"
+  },
+  {
+    "method": "西皮流水板",
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "speech_rows": "3"
+  },
+  {
+    "method": "西皮流水板",
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "speech_rows": "1"
+  }
+]

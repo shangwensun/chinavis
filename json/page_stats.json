@@ -1,0 +1,442 @@
+[
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "page": "1",
+    "line_rows": "26",
+    "speech_rows": "21",
+    "stage_rows": "4",
+    "char_count": "250",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "page": "2",
+    "line_rows": "43",
+    "speech_rows": "31",
+    "stage_rows": "11",
+    "char_count": "543",
+    "role_count": "6"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "page": "3",
+    "line_rows": "42",
+    "speech_rows": "31",
+    "stage_rows": "9",
+    "char_count": "611",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "page": "4",
+    "line_rows": "17",
+    "speech_rows": "14",
+    "stage_rows": "3",
+    "char_count": "608",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001001",
+    "play_name": "空城计",
+    "page": "5",
+    "line_rows": "30",
+    "speech_rows": "17",
+    "stage_rows": "11",
+    "char_count": "413",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "1",
+    "line_rows": "13",
+    "speech_rows": "6",
+    "stage_rows": "5",
+    "char_count": "331",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "2",
+    "line_rows": "36",
+    "speech_rows": "28",
+    "stage_rows": "7",
+    "char_count": "510",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "3",
+    "line_rows": "30",
+    "speech_rows": "19",
+    "stage_rows": "8",
+    "char_count": "529",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "4",
+    "line_rows": "39",
+    "speech_rows": "30",
+    "stage_rows": "8",
+    "char_count": "563",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "5",
+    "line_rows": "39",
+    "speech_rows": "30",
+    "stage_rows": "8",
+    "char_count": "479",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "6",
+    "line_rows": "38",
+    "speech_rows": "28",
+    "stage_rows": "8",
+    "char_count": "516",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "7",
+    "line_rows": "29",
+    "speech_rows": "26",
+    "stage_rows": "3",
+    "char_count": "506",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001002",
+    "play_name": "洪羊洞",
+    "page": "8",
+    "line_rows": "29",
+    "speech_rows": "21",
+    "stage_rows": "8",
+    "char_count": "537",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "page": "1",
+    "line_rows": "14",
+    "speech_rows": "10",
+    "stage_rows": "3",
+    "char_count": "414",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "page": "2",
+    "line_rows": "43",
+    "speech_rows": "42",
+    "stage_rows": "1",
+    "char_count": "500",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "page": "3",
+    "line_rows": "31",
+    "speech_rows": "28",
+    "stage_rows": "3",
+    "char_count": "564",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "page": "4",
+    "line_rows": "38",
+    "speech_rows": "38",
+    "stage_rows": "0",
+    "char_count": "500",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001003",
+    "play_name": "三娘教子",
+    "page": "5",
+    "line_rows": "33",
+    "speech_rows": "31",
+    "stage_rows": "2",
+    "char_count": "648",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "1",
+    "line_rows": "22",
+    "speech_rows": "17",
+    "stage_rows": "4",
+    "char_count": "468",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "2",
+    "line_rows": "49",
+    "speech_rows": "46",
+    "stage_rows": "3",
+    "char_count": "622",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "3",
+    "line_rows": "42",
+    "speech_rows": "40",
+    "stage_rows": "2",
+    "char_count": "708",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "4",
+    "line_rows": "25",
+    "speech_rows": "24",
+    "stage_rows": "1",
+    "char_count": "687",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "5",
+    "line_rows": "38",
+    "speech_rows": "33",
+    "stage_rows": "4",
+    "char_count": "510",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "6",
+    "line_rows": "49",
+    "speech_rows": "44",
+    "stage_rows": "5",
+    "char_count": "512",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "7",
+    "line_rows": "48",
+    "speech_rows": "42",
+    "stage_rows": "6",
+    "char_count": "621",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001004",
+    "play_name": "乌盆计",
+    "page": "8",
+    "line_rows": "9",
+    "speech_rows": "6",
+    "stage_rows": "3",
+    "char_count": "65",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "1",
+    "line_rows": "16",
+    "speech_rows": "10",
+    "stage_rows": "4",
+    "char_count": "351",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "2",
+    "line_rows": "37",
+    "speech_rows": "35",
+    "stage_rows": "2",
+    "char_count": "717",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "3",
+    "line_rows": "27",
+    "speech_rows": "21",
+    "stage_rows": "5",
+    "char_count": "485",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "4",
+    "line_rows": "43",
+    "speech_rows": "35",
+    "stage_rows": "7",
+    "char_count": "530",
+    "role_count": "9"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "5",
+    "line_rows": "25",
+    "speech_rows": "21",
+    "stage_rows": "4",
+    "char_count": "449",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "6",
+    "line_rows": "26",
+    "speech_rows": "23",
+    "stage_rows": "3",
+    "char_count": "606",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "7",
+    "line_rows": "31",
+    "speech_rows": "30",
+    "stage_rows": "1",
+    "char_count": "519",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001005",
+    "play_name": "打鼓骂曹",
+    "page": "8",
+    "line_rows": "25",
+    "speech_rows": "20",
+    "stage_rows": "5",
+    "char_count": "394",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "1",
+    "line_rows": "26",
+    "speech_rows": "21",
+    "stage_rows": "4",
+    "char_count": "441",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "2",
+    "line_rows": "20",
+    "speech_rows": "20",
+    "stage_rows": "0",
+    "char_count": "592",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "3",
+    "line_rows": "30",
+    "speech_rows": "24",
+    "stage_rows": "5",
+    "char_count": "632",
+    "role_count": "5"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "4",
+    "line_rows": "35",
+    "speech_rows": "32",
+    "stage_rows": "3",
+    "char_count": "551",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "5",
+    "line_rows": "37",
+    "speech_rows": "34",
+    "stage_rows": "3",
+    "char_count": "540",
+    "role_count": "4"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "6",
+    "line_rows": "44",
+    "speech_rows": "39",
+    "stage_rows": "4",
+    "char_count": "618",
+    "role_count": "2"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "7",
+    "line_rows": "36",
+    "speech_rows": "28",
+    "stage_rows": "7",
+    "char_count": "504",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "8",
+    "line_rows": "33",
+    "speech_rows": "30",
+    "stage_rows": "3",
+    "char_count": "591",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "9",
+    "line_rows": "31",
+    "speech_rows": "26",
+    "stage_rows": "5",
+    "char_count": "572",
+    "role_count": "3"
+  },
+  {
+    "play_id": "01001006",
+    "play_name": "捉放曹",
+    "page": "10",
+    "line_rows": "26",
+    "speech_rows": "18",
+    "stage_rows": "8",
+    "char_count": "516",
+    "role_count": "2"
+  }
+]
